@@ -8,13 +8,14 @@ import com.xdq.springbootinit.constant.FileConstant;
 import com.xdq.springbootinit.exception.BusinessException;
 import com.xdq.springbootinit.manager.CosManager;
 import com.xdq.springbootinit.model.dto.file.UploadFileRequest;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.model.enums.FileUploadBizEnum;
 import com.xdq.springbootinit.service.UserService;
 import java.io.File;
 import java.util.Arrays;
 import javax.annotation.Resource;
 import javax.servlet.http.HttpServletRequest;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.springframework.web.bind.annotation.PostMapping;

@@ -10,13 +10,14 @@ import com.xdq.springbootinit.model.dto.post.PostQueryRequest;
 import com.xdq.springbootinit.model.dto.postfavour.PostFavourAddRequest;
 import com.xdq.springbootinit.model.dto.postfavour.PostFavourQueryRequest;
 import com.xdq.springbootinit.model.entity.Post;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.model.vo.PostVO;
 import com.xdq.springbootinit.service.PostFavourService;
 import com.xdq.springbootinit.service.PostService;
 import com.xdq.springbootinit.service.UserService;
 import javax.annotation.Resource;
 import javax.servlet.http.HttpServletRequest;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

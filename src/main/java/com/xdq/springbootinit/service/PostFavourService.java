@@ -6,7 +6,7 @@ import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.baomidou.mybatisplus.extension.service.IService;
 import com.xdq.springbootinit.model.entity.Post;
 import com.xdq.springbootinit.model.entity.PostFavour;
-import com.xdq.springbootinit.model.entity.User;
+import com.xdq.xdqapicommon.service.model.entity.User;
 
 /**
  * 帖子收藏服务

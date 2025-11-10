@@ -5,11 +5,12 @@ import com.xdq.springbootinit.common.ErrorCode;
 import com.xdq.springbootinit.common.ResultUtils;
 import com.xdq.springbootinit.exception.BusinessException;
 import com.xdq.springbootinit.model.dto.postthumb.PostThumbAddRequest;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.service.PostThumbService;
 import com.xdq.springbootinit.service.UserService;
 import javax.annotation.Resource;
 import javax.servlet.http.HttpServletRequest;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

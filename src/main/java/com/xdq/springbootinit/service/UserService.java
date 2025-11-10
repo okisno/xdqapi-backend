@@ -3,11 +3,12 @@ package com.xdq.springbootinit.service;
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.baomidou.mybatisplus.extension.service.IService;
 import com.xdq.springbootinit.model.dto.user.UserQueryRequest;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.model.vo.LoginUserVO;
 import com.xdq.springbootinit.model.vo.UserVO;
 import java.util.List;
 import javax.servlet.http.HttpServletRequest;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import me.chanjar.weixin.common.bean.WxOAuth2UserInfo;
 
 /**

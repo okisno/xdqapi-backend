@@ -12,7 +12,6 @@ import com.xdq.springbootinit.constant.CommonConstant;
 import com.xdq.springbootinit.exception.BusinessException;
 import com.xdq.springbootinit.mapper.UserMapper;
 import com.xdq.springbootinit.model.dto.user.UserQueryRequest;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.model.enums.UserRoleEnum;
 import com.xdq.springbootinit.model.vo.LoginUserVO;
 import com.xdq.springbootinit.model.vo.UserVO;
@@ -22,6 +21,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 import javax.servlet.http.HttpServletRequest;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import lombok.extern.slf4j.Slf4j;
 import me.chanjar.weixin.common.bean.WxOAuth2UserInfo;
 import org.apache.commons.lang3.StringUtils;

@@ -4,16 +4,10 @@ import com.baomidou.mybatisplus.core.conditions.update.UpdateWrapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.xdq.springbootinit.common.ErrorCode;
 import com.xdq.springbootinit.exception.BusinessException;
-import com.xdq.springbootinit.exception.ThrowUtils;
 import com.xdq.springbootinit.mapper.UserInterfaceInfoMapper;
-import com.xdq.springbootinit.model.entity.InterfaceInfo;
-import com.xdq.springbootinit.model.entity.UserInterfaceInfo;
 import com.xdq.springbootinit.service.UserInterfaceInfoService;
-import org.apache.commons.lang3.StringUtils;
-import org.apache.ibatis.annotations.Update;
+import com.xdq.xdqapicommon.service.model.entity.UserInterfaceInfo;
 import org.springframework.stereotype.Service;
-
-import java.util.Date;
 
 /**
 * @author xdq

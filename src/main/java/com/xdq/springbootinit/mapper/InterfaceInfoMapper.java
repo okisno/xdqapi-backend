@@ -1,7 +1,7 @@
 package com.xdq.springbootinit.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.xdq.springbootinit.model.entity.InterfaceInfo;
+import com.xdq.xdqapicommon.service.model.entity.InterfaceInfo;
 
 /**
 * @author xdq

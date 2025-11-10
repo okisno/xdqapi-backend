@@ -2,7 +2,7 @@ package com.xdq.springbootinit.service;
 
 import com.xdq.springbootinit.model.entity.PostThumb;
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.xdq.springbootinit.model.entity.User;
+import com.xdq.xdqapicommon.service.model.entity.User;
 
 /**
  * 帖子点赞服务

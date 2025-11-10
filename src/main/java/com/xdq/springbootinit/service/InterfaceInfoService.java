@@ -1,7 +1,7 @@
 package com.xdq.springbootinit.service;
 
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.xdq.springbootinit.model.entity.InterfaceInfo;
+import com.xdq.xdqapicommon.service.model.entity.InterfaceInfo;
 
 /**
 * @author xdq

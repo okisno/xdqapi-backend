@@ -10,10 +10,11 @@ import com.xdq.springbootinit.exception.BusinessException;
 import com.xdq.springbootinit.mapper.PostFavourMapper;
 import com.xdq.springbootinit.model.entity.Post;
 import com.xdq.springbootinit.model.entity.PostFavour;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.service.PostFavourService;
 import com.xdq.springbootinit.service.PostService;
 import javax.annotation.Resource;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import org.springframework.aop.framework.AopContext;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

@@ -16,7 +16,6 @@ import com.xdq.springbootinit.model.dto.user.UserQueryRequest;
 import com.xdq.springbootinit.model.dto.user.UserRegisterRequest;
 import com.xdq.springbootinit.model.dto.user.UserUpdateMyRequest;
 import com.xdq.springbootinit.model.dto.user.UserUpdateRequest;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.model.vo.LoginUserVO;
 import com.xdq.springbootinit.model.vo.UserVO;
 import com.xdq.springbootinit.service.UserService;
@@ -26,6 +25,7 @@ import javax.annotation.Resource;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
+import com.xdq.xdqapicommon.service.model.entity.User;
 import lombok.extern.slf4j.Slf4j;
 import me.chanjar.weixin.common.bean.WxOAuth2UserInfo;
 import me.chanjar.weixin.common.bean.oauth2.WxOAuth2AccessToken;

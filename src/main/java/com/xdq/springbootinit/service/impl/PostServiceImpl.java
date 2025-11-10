@@ -15,7 +15,6 @@ import com.xdq.springbootinit.model.dto.post.PostQueryRequest;
 import com.xdq.springbootinit.model.entity.Post;
 import com.xdq.springbootinit.model.entity.PostFavour;
 import com.xdq.springbootinit.model.entity.PostThumb;
-import com.xdq.springbootinit.model.entity.User;
 import com.xdq.springbootinit.model.vo.PostVO;
 import com.xdq.springbootinit.model.vo.UserVO;
 import com.xdq.springbootinit.service.PostService;
@@ -29,6 +28,8 @@ import java.util.Set;
 import java.util.stream.Collectors;
 import javax.annotation.Resource;
 import javax.servlet.http.HttpServletRequest;
+
+import com.xdq.xdqapicommon.service.model.entity.User;
 import lombok.extern.slf4j.Slf4j;
 import cn.hutool.core.collection.CollUtil;
 import org.apache.commons.lang3.ObjectUtils;
